@@ -1,0 +1,45 @@
+sources:
+  - id: simon-willison
+    name: Simon Willison
+    url: https://simonwillison.net/atom/everything
+    homepage: https://simonwillison.net/
+  - id: langchain
+    name: LangChain Blog
+    url: https://blog.langchain.dev/rss/
+    homepage: https://blog.langchain.dev/
+  - id: huggingface
+    name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    homepage: https://huggingface.co/blog
+  - id: google-ai
+    name: Google AI Blog
+    url: https://blog.google/technology/ai/rss/
+    homepage: https://blog.google/technology/ai/
+  - id: openai
+    name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    homepage: https://openai.com/news
+  - id: anthropic
+    name: Anthropic News
+    url: https://www.anthropic.com/news/rss.xml
+    homepage: https://www.anthropic.com/news
+  - id: semantic-kernel
+    name: Semantic Kernel
+    url: https://devblogs.microsoft.com/semantic-kernel/feed/
+    homepage: https://devblogs.microsoft.com/semantic-kernel/
+  - id: llamaindex
+    name: LlamaIndex Blog
+    url: https://www.llamaindex.ai/blog/rss.xml
+    homepage: https://www.llamaindex.ai/blog
+  - id: hn-agent
+    name: Hacker News AI Agent
+    url: https://hnrss.org/newest?q=AI+agent
+    homepage: https://news.ycombinator.com/
+  - id: arxiv-ai
+    name: arXiv cs.AI
+    url: https://rss.arxiv.org/rss/cs.AI
+    homepage: https://arxiv.org/list/cs.AI/recent
+  - id: cursor
+    name: Cursor Changelog
+    url: https://cursor.com/changelog/rss.xml
+    homepage: https://cursor.com/changelog
