@@ -9,8 +9,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 2,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -23,8 +23,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -37,8 +37,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -51,8 +51,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -65,8 +65,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -79,7 +79,7 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
+      "fetched_count": 2,
       "fetch_success_count": 0,
       "last_error": "HTTP 404",
       "enabled": true
@@ -93,8 +93,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -107,7 +107,7 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
+      "fetched_count": 2,
       "fetch_success_count": 0,
       "last_error": "HTTP 404",
       "enabled": true
@@ -121,9 +121,9 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 3,
-      "fetched_count": 1,
+      "fetched_count": 2,
       "fetch_success_count": 1,
-      "last_error": null,
+      "last_error": "HTTP 502",
       "enabled": true
     },
     {
@@ -135,8 +135,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 8,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -149,8 +149,8 @@
       "status": "seed",
       "days_observed": 0,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -161,10 +161,10 @@
       "homepage": "https://til.simonwillison.net",
       "tier": "discovered",
       "status": "probation",
-      "days_observed": 1,
+      "days_observed": 2,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -175,10 +175,10 @@
       "homepage": "https://developers.openai.com",
       "tier": "discovered",
       "status": "probation",
-      "days_observed": 1,
+      "days_observed": 2,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     },
@@ -189,29 +189,15 @@
       "homepage": "https://news.ycombinator.com/",
       "tier": "discovered",
       "status": "probation",
-      "days_observed": 1,
+      "days_observed": 2,
       "relevant_count": 0,
-      "fetched_count": 1,
-      "fetch_success_count": 1,
+      "fetched_count": 2,
+      "fetch_success_count": 2,
       "last_error": null,
       "enabled": true
     }
   ],
-  "yesterday_story_ids": [
-    "https://arxiv.org/abs/2405.16640",
-    "https://arxiv.org/abs/2612.15914",
-    "https://arxiv.org/abs/2612.15898",
-    "https://arxiv.org/abs/2612.17336",
-    "https://arxiv.org/abs/2612.15688",
-    "https://arxiv.org/abs/2612.15896",
-    "https://arxiv.org/abs/2608.19701",
-    "https://arxiv.org/abs/2612.15895",
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-    "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories",
-    "https://github.com/xqtrai/irtex",
-    "https://github.com/wuru960429-art/memvault"
-  ],
+  "yesterday_story_ids": [],
   "seen_item_keys": [
     "oai:arXiv.org:2405.16640v3",
     "oai:arXiv.org:2612.15914v1",
@@ -227,10 +213,11 @@
     "https://news.ycombinator.com/item?id=50851403",
     "https://news.ycombinator.com/item?id=50852939"
   ],
-  "last_run_at": "2026-12-12T14:00:40.197362+00:00",
+  "last_run_at": "2026-12-13T12:13:44.085146+00:00",
   "errors": [
-    "https://static.simonwillison.net: HTTP 404",
+    "https://static.inaturalist.org: HTTP 403",
     "Anthropic News: HTTP 404",
-    "LlamaIndex Blog: HTTP 404"
+    "LlamaIndex Blog: HTTP 404",
+    "Hacker News AI Agent: HTTP 502"
   ]
 }
